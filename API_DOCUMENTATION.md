@@ -746,4 +746,4 @@ try {
 
 ---
 
-For more information, see the main [README](README.md) or join our [Discord server](https://discord.gg/yourserver).
+For more information, see the main [README](README.md) or open an issue in this repository.

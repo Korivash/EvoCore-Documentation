@@ -13,6 +13,10 @@
 
 </div>
 
+> **Note:** this repository holds the EvoCore documentation only. The bot's source code is not public.
+> For an open-source World of Warcraft Discord bot by the same author, see
+> [Korivash/World-of-Warcraft-Discord-Bot](https://github.com/Korivash/World-of-Warcraft-Discord-Bot).
+
 ---
 
 ## 📋 Table of Contents
@@ -130,8 +134,9 @@ Before installing EvoCore, ensure you have:
 
 ### 1. Clone the Repository
 
+Get the EvoCore source from the maintainer (it is not published on GitHub), then open the project folder:
+
 ```bash
-git clone https://github.com/yourusername/evocore-bot.git
 cd evocore-bot
 ```
 
@@ -583,7 +588,6 @@ We welcome contributions! Please follow these guidelines:
 ### 1. Fork & Clone
 
 ```bash
-git clone https://github.com/yourusername/evocore-bot.git
 cd evocore-bot
 git checkout -b feature/my-feature
 ```
@@ -630,14 +634,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ### Documentation
 
 - [Full Documentation](DOCUMENTATION.md)
-- [Setup Guide](SETUP.md)
+- [Quick Reference](QUICK_REFERENCE.md)
+- [API Documentation](API_DOCUMENTATION.md)
 - [Changelog](CHANGELOG.md)
 
 ### Community
 
-- **Discord Server**: [Join our Discord](https://discord.gg/yourserver)
-- **Issues**: [GitHub Issues](https://github.com/yourusername/evocore-bot/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/evocore-bot/discussions)
+- **Issues and doc fixes**: [GitHub Issues](https://github.com/Korivash/EvoCore-Documentation/issues)
 
 ### Frequently Asked Questions
 
@@ -670,15 +673,6 @@ pm2 restart evocore
 - **Raider.IO** - Mythic+ scoring data
 - **Google Gemini** - AI-powered trivia generation
 - All contributors and community members
-
----
-
-## 📊 Statistics
-
-![GitHub stars](https://img.shields.io/github/stars/yourusername/evocore-bot?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/evocore-bot?style=social)
-![GitHub issues](https://img.shields.io/github/issues/yourusername/evocore-bot)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/yourusername/evocore-bot)
 
 ---
 
